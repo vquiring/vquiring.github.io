@@ -12,9 +12,6 @@
   --color-white: #FFFFFF;
 
   
-
-  --font-base: "Inter", sans-serif;
-  --font-heading: "Special Gothic Condensed One", sans-serif;
 }
 
 
@@ -41,7 +38,7 @@ body {
 
 /* Brand name */
 .navbar-name {
-  font-family: var(--font-heading);
+  font-family: var(--site-font);
   font-size: 2rem;
   letter-spacing: 0.01em;
   color: var(--color-white);
@@ -53,7 +50,7 @@ body {
 
 /* Links */
 .main-navbar .nav-link {
-  font-family: var(--font-base);
+  font-family: var(--site-font);
   font-weight: 400;
   color: var(--color-white);
   padding: 0.5rem 1rem;
@@ -152,7 +149,7 @@ section:nth-of-type(even) {
 h1,
 h2,
 h3 {
-  font-family: var(--font-heading);
+  font-family: var(--site-heading-font);
 }
 
 
@@ -177,6 +174,10 @@ h3 {
 * {
   box-sizing: border-box;
 }
+
+.progress { color: var(--color-muted); }
+.progress-bar { background-color: var(--site-primary); }
+.badge { font-weight: 600; }
 
 /* Style inputs for forms*/
 input[type=text], select, textarea {
