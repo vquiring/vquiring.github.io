@@ -19,7 +19,7 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 :root{
   /* Brand palette */
-  --site-primary: #1e3a5f; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary: #1E3A5F; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
   --site-primary-hover: #0D9488; /* EDIT: primary hover colour; hovered buttons and links */
   --site-primary-active: #0D9488; /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: rgb(30, 58, 95); /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
@@ -29,8 +29,8 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-secondary-rgb: 100, 116, 139; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors â€” adjust to match your brand */
-  --site-success: #198754; /* EDIT: success/confirmation status colour */
-  --site-success-rgb: 25, 135, 84; /* EDIT: RGB channels matching success colour */
+  --site-success: #0d9488; /* EDIT: success/confirmation status colour */
+  --site-success-rgb: 13, 148, 136; /* EDIT: RGB channels matching success colour */
   --site-info: #0dcaf0; /* EDIT: information status colour */
   --site-info-rgb: 13, 202, 240; /* EDIT: RGB channels matching information colour */
   --site-warning: #ffc107; /* EDIT: caution/warning status colour; check text contrast */
@@ -39,8 +39,8 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #dbb6b6; /* EDIT: overall page background */
-  --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-body-bg: #F8FAFC; /* EDIT: overall page background */
+  --site-surface: ##889fbd; /* EDIT: cards, forms, modals and accordion backgrounds */
   --site-surface-muted: #f8fafc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
   --site-text: #212529; /* EDIT: default paragraph/body and table text */
   --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
@@ -50,8 +50,8 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
-  --site-heading-font: var(--site-font); /* EDIT: font for headings h1â€“h6 */
+  --site-font: system-ui, "Inter", Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-heading-font: "Special Gothic Condensed One", sans-serif; /* EDIT: font for headings h1â€“h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
   --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
