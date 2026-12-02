@@ -319,3 +319,5 @@ input[type=submit]:hover {
   color: var(--color-text);
   transform: rotateY(180deg);
 }
+.progress { height: 1.75rem; }
+.progress-bar { line-height: 1.75rem; font-size: 0.9rem; }
