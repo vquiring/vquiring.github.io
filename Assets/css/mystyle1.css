@@ -108,7 +108,7 @@ Using the same group names as for light mode so no other modification to code is
 .profile-photo {
   border-radius: 50%;
 }
-/*Add info to cliackable links */
+/*Add info colour to cliackable links */
 .list-cert a {
   text-decoration: underline;
 }
@@ -134,12 +134,14 @@ Using the same group names as for light mode so no other modification to code is
   border-radius: 4px;
 }
 
+/* Designing Footer colours to place on all pages */
 .footer {
   text-align: center;
   padding: 5px;
   background-color: var(--bs-primary);
   color: var(--site-text-muted);
 }
+/*Defining padding for all pages/sections to allow white space vertically and horizontally*/
 .section-container {
   padding: 1rem;
   padding-bottom: 20px;
@@ -151,7 +153,7 @@ Using the same group names as for light mode so no other modification to code is
   box-sizing: border-box;
 }
 
-/* Style inputs for forms*/
+/* Style inputs for FORM/CONTACT US*/
 input[type=text], select, textarea {
   width: 100%;
   padding: 12px;
@@ -180,6 +182,7 @@ input[type=submit]:hover {
   background-color: var(--color-bg-alt);
 }
 
+/* FLIP CARDS */
 /*To create flip card for portfolio projects with each card flipping for a description of the project*/
 .card-container {
   padding: 20px;
@@ -240,9 +243,12 @@ input[type=submit]:hover {
   color: var(--site-surface-muted);
   transform: rotateY(180deg);
 }
+
+/* PROGRESS BARS */
 .progress { height: 1.75rem; }
 .progress-bar { line-height: 1.75rem; font-size: 0.9rem; }
 
+/*SOCIAL MEDIA ICONS*/
 .fa {
   padding: 20px;
   font-size: 30px;
