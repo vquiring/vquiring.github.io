@@ -1,109 +1,127 @@
-/* To define the colours so it is easier to recall them throughhout the site if changes are made */
-
-:root {
-  --color-primary: #1E3A5F;
-  --color-primary-dark: #11223A;
-  --color-accent: #0D9488;
-  --color-text: #0F172A;
-  --color-muted: #879ebd;
-  --color-bg: #F8FAFC;
-  --color-bg-alt: #889fbd;
-  --color-border: #CBD5E1;
-  --color-white: #FFFFFF;
-
-  
-}
-
-
-  
-
 /* Reset default browser spacing */
 body {
   margin: 0;
   padding: 0;
-  line-height: 1.6
 }
 
-.header-bar {
-  background-color: var(--color-bg);
-  border-bottom: 1px solid var(--color-border);
+/* Placing a hover link on the brand text to make it more obvious it is clickable */
+.navbar {
+  --bs-navbar-brand-hover-color: var(--site-link-hover);
+}
+/* Setting up dark theme colours that follow brand palette */
+/* Dark theme colors */
+[data-bs-theme="dark"] {
+  --site-primary: #4A6FA5;
+  --site-primary-hover: #5C80B8;
+  --site-primary-active: #3D5E8E;
+  --site-primary-rgb: 74, 111, 165;
+  --site-secondary: #4BA5A9;
+  --site-secondary-hover: #6BB8BB;
+  --site-secondary-active: #3A8489;
+  --site-secondary-rgb: 75, 165, 169;
+  /* semantic colours*/
+  --site-success: #5CB88A;
+  --site-success-rgb: 92, 184, 138;
+  --site-info: #5B9BE0;
+  --site-info-rgb: 91, 155, 224;
+  --site-warning: #E8B95A;
+  --site-warning-rgb: 232, 185, 90;
+  --site-danger: #D9686B;
+  --site-danger-rgb: 217, 104, 107;
+  /* backgrounds and text*/
+  --site-body-bg: #0F1520;
+  --site-surface: #1A2333;
+  --site-surface-muted: #243044;
+  --site-text: #E2E8F0;
+  --site-text-muted: #A0AAB8;
+  --site-heading: #F8F9FA;
+  --site-border: #3A4658;
+  --site-border-strong: #5F6A7C;
+  --site-link: #53647f;
+  --site-link-hover: #9fe0e2;
 }
 
-/* Main navigation bar */
-.main-navbar {
-  background-color: var(--color-primary);
-  padding: 0.75rem 1.5rem;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.2);
+/* Applying dark mode to the navigation bar and general site colours/components
+Using the same group names as for light mode so no other modification to code is necessary */
+[data-bs-theme="dark"] body {
+  background-color: var(--site-surface);
+  color: var(--site-text);
 }
 
-/* Brand name */
-.navbar-name {
-  font-family: var(--site-font);
-  font-size: 2rem;
-  letter-spacing: 0.01em;
-  color: var(--color-white);
+/* Navbar in dark mode with icon as toggle */
+[data-bs-theme="dark"] .navbar {
+  --bs-navbar-brand-color: var(--site-text);
+  --bs-navbar-brand-hover-color: #fff;
+  --bs-navbar-color: var(--site-text);
+  --bs-navbar-hover-color: var(--site-link-hover);
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-toggler-border-color: var(--site-border);
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
-.navbar-name:hover {
-  color: var(--color-accent);
+[data-bs-theme="dark"] .nav-pills .nav-link.active,
+[data-bs-theme="dark"] .nav-pills .show > .nav-link {
+  background-color: var(--site-secondary);
+  color: #111;
 }
 
-/* Links */
-.main-navbar .nav-link {
-  font-family: var(--site-font);
-  font-weight: 400;
-  color: var(--color-white);
-  padding: 0.5rem 1rem;
-  border-radius: 4px;
-  transition: background-color 0.2s ease, color 0.2s ease;
+
+/*Creating a toggle button for dark mode for the navbar link*/
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--site-border-strong);
+  border-radius: 999px;
+  background-color: var(--site-surface);
+  color: var(--site-text);
+  font: inherit;
+  font-size: 0.9rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.main-navbar .nav-link:hover,
-.main-navbar .nav-link:focus {
-  background-color: var(--color-primary-dark);
-  color: var(--color-white);
+.theme-toggle:hover {
+  background-color: var(--site-surface-muted);
+  border-color: var(--site-primary);
 }
 
-/* Current page */
-.main-navbar .nav-link.active {
-  background-color: var(--color-accent);
-  color: var(--color-white);
-  font-weight: 700;
+.theme-toggle:active {
+  background-color: var(--site-primary-active);
+  color: var(--site-text-muted);
 }
 
-/* Mobile menu button */
-.main-navbar .navbar-toggler {
-  border-color: rgba(255, 255, 255, 0.5);
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--site-primary);
+  outline-offset: 2px;
 }
 
-.main-navbar .navbar-toggler-icon {
-  filter: invert(1);
+.theme-toggle__icon {
+  display: inline-flex;
+  font-size: 1rem;
 }
 
-/* Trying to alternate the colours on the sections throughout the site */
-section {
-  background-color: var(--color-bg);
-  color: var(--color-text);
+/* Add rounded profile image */
+.profile-photo {
+  border-radius: 50%;
 }
-
-section:nth-of-type(even) {
-  background-color: var(--color-muted);
-}
-
 /*Add info to cliackable links */
 .list-cert a {
   text-decoration: underline;
 }
 
-/* Chronology container  in order to list education and work experience in similar box layout.*/
+/* Chronology container in order to list education and work experience in similar box layout.*/
 .chronology-item {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
   max-width: 1600px;
   padding: 2rem;
-  background-color: var(--color-white);
-  border: 1px solid var(--color-border);
+  background-color: var(--site-surface);
+  border: 1px solid var(--site-border-strong);
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
   margin-bottom: 2rem;
@@ -111,7 +129,7 @@ section:nth-of-type(even) {
 
 .degree {
   padding: 1.25rem 1.5rem;
-  background-color: var(--color-bg);
+  background-color: var(--site-surface-muted);
   border-left: 4px solid var(--color-accent);
   border-radius: 4px;
 }
@@ -119,169 +137,62 @@ section:nth-of-type(even) {
 .footer {
   text-align: center;
   padding: 5px;
-  background-color: var(--color-primary);
-  color: var(--color-muted);
+  background-color: var(--bs-primary);
+  color: var(--site-text-muted);
 }
-.section-title {
-  margin-top: auto;
-  margin-bottom: 5rem;
-}
-
-.about {
-  margin-top: 5rem;
-  margin-bottom: 5rem;
-}
-
-.container {
-  display: grid;
-  grid-template-columns: auto auto auto;
-  background-color: var(--color-primary);
-  padding: 10px;
-}
-.container div {
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-primary);
-  padding: 10px;
-  text-align: center;
-}
-
-h1,
-h2,
-h3 {
-  font-family: var(--site-heading-font);
+.section-container {
+  padding: 1rem;
+  padding-bottom: 20px;
 }
 
 
-/* Container for skill bars */
-.container-skills {
-  background-color: var(--color-border);
-
-}
-
-.skills {
-  text-align: right; /* Right-align text */
-  padding-top: 1px; /* Add top padding */
-  padding-bottom: 2px; /* Add bottom padding */
-  color: var(--color-text); /* White text color */
-}
-
-.novice {width: 50%; background-color: var(--color-accent);} /* Green */
-.competent {width: 60%; background-color: var(--color-accent);} /* Blue */
-.proficient {width: 75%; background-color: var(--color-accent);} /* Red */
-.expert {width: 100%; background-color: var(--color-accent);} /* Dark Grey */
 
 * {
   box-sizing: border-box;
 }
 
-.progress { color: var(--color-muted); }
-.progress-bar { background-color: var(--site-primary); }
-.badge { font-weight: 600; }
-
 /* Style inputs for forms*/
 input[type=text], select, textarea {
   width: 100%;
   padding: 12px;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--site-border-strong);
   margin-top: 6px;
   margin-bottom: 16px;
   resize: vertical;
 }
 
 input[type=submit] {
-  background-color: var(--color-primary);
-  color: var(--color-white);
+  background-color: var(--bs-secondary);
+  color: var(--site-surface-muted);
   padding: 12px 20px;
   border: none;
   cursor: pointer;
 }
 
 input[type=submit]:hover {
-  background-color: var(--color-accent);
-}
-
-/* Style the container/contact section */
-.container-contact {
-  border-radius: 5px;
-  background-color: var(--color-bg);
-  padding: 10px;
+  background-color: var(--site-secondary-hover);
 }
 
 /* Create two columns that float next to eachother */
 .column {
-  float: left;
-  width: 50%;
   margin-top: 6px;
   padding: 20px;
   background-color: var(--color-bg-alt);
 }
 
-/* Clear floats after the columns */
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
-@media screen and (max-width: 600px) {
-  .column, input[type=submit] {
-    width: 100%;
-    margin-top: 0;
-  }
-}
-
-/* Style the buttons that are used to open and close the accordion panel */
-.accordion {
-  color: var(--color-primary);
-  cursor: pointer;
-  padding: 18px;
-  width: 100%;
-  text-align: left;
-  border: none;
-  outline: none;
-  transition: 0.4s;
-}
-
-/* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
-.active.accordion, .accordion:hover {
-  background-color: var(--color-bg);
-}
-
-/* Style the accordion panel. Note: hidden by default */
-.panel {
-  padding: 0 18px;
-  background-color: var(--color-bg);
-  display: none;
-  overflow: hidden;
-}
-.accordion:after {
-  content: '\02795'; /* Unicode character for "plus" sign (+) */
-
-  color: var(--color-accent);
-  float: right;
-}
-
-.active.accordion:after {
-  content: "\2796"; /* Unicode character for "minus" sign (-) */
-  color: var(--color-accent)
-}
-
 /*To create flip card for portfolio projects with each card flipping for a description of the project*/
 .card-container {
-  display: grid;
-  justify-content: center;
-  gap: 20px;
-  flex-wrap: wrap;
-  padding: 40px;
+  padding: 20px;
 }
 
+/*To create the card size so there is no overlap on any screens*/
 .flip-card {
   background-color: transparent;
-  width: 200px;
-  height: 200px;
+  width: 100%;
+  max-width: 300px;
+  height: 400px;
+  margin: 0 auto; 
   perspective: 1000px;
-
 }
 
 .flip-card-inner {
@@ -294,6 +205,7 @@ input[type=submit]:hover {
   transition: transform 0.6s;
   transform-style: preserve-3d;
   box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  background-color: var(--site-secondary);
 }
 
 .flip-card:hover .flip-card-inner {
@@ -303,21 +215,45 @@ input[type=submit]:hover {
 .flip-card-front, .flip-card-back {
   position: absolute;
   width: 100%;
-  height: 100%;
+  height:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5px;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
   overflow:auto
 }
 
 .flip-card-front {
-  background-color: var(--color-primary);
-  color: var(--color-white);
+  background-color: var(--bs-primary);
+}
+
+.project-title{
+  color: var(--site-surface);
 }
 
 .flip-card-back {
   background-color: var(--color-accent);
-  color: var(--color-text);
+  color: var(--site-surface-muted);
   transform: rotateY(180deg);
 }
 .progress { height: 1.75rem; }
 .progress-bar { line-height: 1.75rem; font-size: 0.9rem; }
+
+.fa {
+  padding: 20px;
+  font-size: 30px;
+  width: 65px;
+  text-align: center;
+  text-decoration: none;
+  margin: 5px 2px;
+  border-radius: 50%;
+}
+
+.fa-linkedin {
+  background: var(--site-primary);
+  color: white;
+}

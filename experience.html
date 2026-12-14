@@ -1,72 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-<!-- Head section-->
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vanessa Quiring | Experience</title>
+    <title>Vanessa Quiring | Home</title>
 
-    <!-- Bootstrap 5 and stylesheet -->
+    <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Site styles -->
     <link rel="stylesheet" href="../Assets/css/Bootstrap.css">
-    <!-- Site stylesheet -->
     <link rel="stylesheet" href="../Assets/css/mystyle1.css">
 
-    <!-- Fonts and loading fonts -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Special+Gothic+Condensed+One&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:ital@0;1&display=swap" rel="stylesheet">
+   
+
+
+
     <!-- Bootstrap JS and shared site script. "defer" runs them after the page is parsed, so dark mode is applied before the page is shown -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
     <script src="../Assets/js/main.js" defer></script>
 </head>
-
 <body>
-<!-- aria-label added in for accessibility readers-->
 
-<!--Header Start-->
 <header class="header-bar">
-<div class="sticky-top">
-  <nav class="navbar navbar-expand-lg navbar-dark main-navbar" aria-label="Main navigation">
-    <!-- Logo and name -->
-    <a class="navbar-brand navbar-name d-flex align-items-center" href="index.html">VQ</a>
+    <nav class="navbar bg-primary navbar-expand-lg sticky-top">
+        <div class="container-fluid">
+            <!-- Brand -->
+            <a class="navbar-brand me-auto" href="index.html">VQ</a>
 
-    <!-- Toggle button for smaller screens to open hamburger menu-->
-    <button class="navbar-toggler ms-auto" type="button"
-            data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            <!-- Hamburger button for smaller screens -->
+            <button class="navbar-toggler ms-auto" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
             aria-controls="navbarNav" aria-expanded="false"
             aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+            <span class="navbar-toggler-icon"></span>
+            </button>
 
-    <!-- Navigation links -->
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item">
-          <a class="nav-link" href="index.html">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="experience.html">Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="professionaloutreach.html">Professional Outreach</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="portfolio.html">Portfolio</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="contact.html">Contact Me</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
-</div>
+
+            <!-- Navigation links -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav nav-pills ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="experience.html">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="professionaloutreach.html">Professional Outreach</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Me</a>
+                    </li>
+                </ul>
+                <button id="darkModeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+                <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+                <span class="theme-toggle__label">Dark mode</span>
+            </button>
+            </div>
+        </div>
+    </nav>
 </header>
-<!-- Header Ends-->
 
 <main>
-    <!--Use section to delimit the sections which alternates colours based on CSS-->
     <!--Section 1 - Work Experience -->
     <section>
     <!--Creating fluid container to adapt to different screen sizes-->
@@ -108,104 +110,153 @@
     </section>
 
     <section>
-    <div class="container-fluid">
-    <h1>Certifications</h1>
-    <div class="list-cert">
-    <p>
-    <ul>        
-        <li>ICAgile Certified Professional (ICP), Issuer <a href="https://theagilecompany.org/agile-fundamentals-icp-icagile">ICAgile</a>, 2025</li>
-        <li>Learning REST APIs, LinkedIn, 2022</li>
-        <li>Project Management Foundations, LinkedIn, 2021</li>
-        <li>Become a Manager, LinkedIn, 2020</li>
-        <li>Project Management Foundations: Small Projects, LinkedIn, 2020</li>
-        <li>Teamwork Foundations, LinkedIn, 2020</li>
-        <li>Managing Conflict : A Practical Guide to Resolution in the Workplace, LinkedIn, 2019</li>
-        <li>Alternative Basic Library Education (ABLE) Technical Services Sequence, Idaho Commission for Libraries, 2018</li>
-        <li>Le professionel en situation de gestion, HEC Montréal, 2021</li>
-        <li>E-leadership : comment être un bon leader à distance?, HEC Montréal, 2022</li>
-    </ul>
-    </p>
-    </div>
-    </div>
+      <div class="container-fluid">
+      <h1 class="section-title">Certifications</h1>
+        <div class="list-cert">
+          <table class="table">
+      <thead>
+        <tr>
+          <th scope="col">Certification</th>
+          <th scope="col">Granting agency</th>
+          <th scope="col">Year</th>
+        </tr>
+      <tbody>
+        <tr>
+          <td>ICAgile Certified Professional (ICP)</td>
+          <td><a href="https://theagilecompany.org/agile-fundamentals-icp-icagile">ICAgile</a></td>
+          <td>2025</td>
+        </tr>
+        <tr>
+          <td>E-leadership : comment être un bon leader à distance?</td>
+          <td>HEC Montréal</td>
+          <td>2022</td>
+        </tr>
+        <tr>
+          <td>Learning REST APIs</td>
+          <td>LinkedIn</td>
+          <td>2022</td>
+        </tr>
+        <tr>
+          <td>Le professionnel en situation de gestion</td>
+          <td>HEC Montréal</td>
+          <td>2021</td>
+        </tr>
+        <tr>
+          <td>Project Management Foundations</td>
+          <td>LinkedIn</td>
+          <td>2021</td>
+        </tr>
+        <tr>
+          <td>Become a Manager</td>
+          <td>LinkedIn</td>
+          <td>2020</td>
+        </tr>
+        <tr>
+          <td>Project Maangement Foundations: Small Projects</td>
+          <td>LinkedIn</td>
+          <td>2020</td>
+        </tr>
+        <tr>
+          <td>Teamwork Foundations</td>
+          <td>LinkedIn</td>
+          <td>2020</td>
+        </tr>
+        <tr>
+          <td>Managing Conflict : A Practical Guide to Resolution in the Workplace</td>
+          <td>LinkedIn</td>
+          <td>2019</td>
+        </tr>
+        <tr>
+          <td>Alternative Basic Library Education (ABLE) Technical Services Sequence</td>
+          <td>Idaho Commission for Libraries</td>
+          <td>2018</td>
+        </tr>
+      </tbody>
+          </table>      
+        </div>
+      </div>
     </section>
-    <section id="grid">
+
+    <section id="grid" class="section-container">
+      <div class="container-fluid">
       <h1 class="section-title">Technical Skills</h1>
         <div class="container text-center">
-          <div class="row row-cols-2 g-4">
+          <div class="row row-cols-1 row-cols-md-2 g-4">
             <div class="col">
               <p class="mb-2">HTML</p>
-              <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-              <div class="progress-bar text-bg-success" style="width: 60%">Competent</div>
+              <div class="progress" role="progressbar" aria-label="HTML skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar" style="width: 60%">Competent</div>
               </div>
             </div>
             <div class="col">
               <p class="mb-2">CSS</p>
-              <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-              <div class="progress-bar text-bg-success" style="width: 60%">Competent</div>
+              <div class="progress" role="progressbar" aria-label="CSS skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar" style="width: 60%">Competent</div>
               </div>
             </div>
           <div class="col">
             <p class="mb-2">Python</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 60%">Competent</div>
+            <div class="progress" role="progressbar" aria-label="Python skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 60%">Competent</div>
             </div>
           </div>
           <div class="col">
             <p class="mb-2">RapidMiner</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 40%">Novice</div>
+            <div class="progress" role="progressbar" aria-label="RapidMiner skill level" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 40%">Novice</div>
             </div>
           </div>
           <div class="col">
-            <p class="mb-2">RapidMiner</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 40%">Novice</div>
+            <p class="mb-2">Github</p>
+            <div class="progress" role="progressbar" aria-label="Github skill level" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 40%">Novice</div>
             </div>
           </div>
           <div class="col">
-            <p class="mb-2">RapidMiner</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 60%">Competent</div>
+            <p class="mb-2">Visual Studio Code</p>
+            <div class="progress" role="progressbar" aria-label="Visual Studio Code skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 60%">Competent</div>
             </div>
           </div>
           <div class="col">
             <p class="mb-2">RDA and AACR2</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 100%">Expert</div>
+            <div class="progress" role="progressbar" aria-label="RDA and AACR2 skill level" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 100%">Expert</div>
             </div>
           </div>
           <div class="col">
             <p class="mb-2">MARC21</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 100%">Expert</div>
+            <div class="progress" role="progressbar" aria-label="MARC21 skill level" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 100%">Expert</div>
             </div>
           </div>
           <div class="col">
             <p class="mb-2">Excel</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 100%">Expert</div>
+            <div class="progress" role="progressbar" aria-label="Excel skill level" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 100%">Expert</div>
             </div>
           </div>
           <div class="col">
             <p class="mb-2">Power BI</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 60%">Competent</div>
+            <div class="progress" role="progressbar" aria-label="Power BI skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 60%">Competent</div>
             </div>
           </div>
           <div class="col">
             <p class="mb-2">MicroStrategy</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 80%">Proficient</div>
+            <div class="progress" role="progressbar" aria-label="Microstrategy skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 80%">Proficient</div>
             </div>
           </div>
           <div class="col">
             <p class="mb-2">Confluence and JIRA</p>
-            <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-            <div class="progress-bar text-bg-success" style="width: 80%">Proficient</div>
+            <div class="progress" role="progressbar" aria-label="Confluence and JIRA skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 80%">Proficient</div>
             </div>
           </div>
           </div>
         </div>
+      </div>
 
 </section>
 </div>

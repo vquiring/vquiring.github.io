@@ -1,33 +1,31 @@
-// Shared site script: dark mode and footer year, used on every page
-document.addEventListener('DOMContentLoaded', function () {
-    const body = document.body;
-    const toggle = document.getElementById('darkModeToggle');
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.getElementById("darkModeToggle");
+  if (!toggle) return;
 
-    // Apply the saved preference as soon as the page loads
-function applyTheme(isDark) {
-        body.classList.toggle('dark-mode', isDark);
-        if (toggle) {
-            toggle.setAttribute('aria-pressed', String(isDark));
-        }
-    }
+  const label = toggle.querySelector(".theme-toggle__label");
 
-applyTheme(localStorage.getItem('darkMode') === 'true');
+  function setTheme(theme) {
+    document.documentElement.setAttribute("data-bs-theme", theme);
+    localStorage.setItem("theme", theme);
+    toggle.setAttribute("aria-pressed", String(theme === "dark"));
+    if (label) label.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+  }
 
-    // Toggle and save the choice so it carries across pages
-    if (toggle) {
-        toggle.addEventListener('click', function () {
-            const isDark = !body.classList.contains('dark-mode');
-            applyTheme(isDark);
-            localStorage.setItem('darkMode', String(isDark));
-        });
-    }
+  setTheme(localStorage.getItem("theme") || "light");
+
+  toggle.addEventListener("click", () => {
+    const currentTheme =
+      document.documentElement.getAttribute("data-bs-theme");
+    setTheme(currentTheme === "dark" ? "light" : "dark");
+  });
+});
 
     // Keep the footer year current
     const year = document.getElementById('year');
     if (year) {
         year.textContent = new Date().getFullYear();
     }
-});
+
 // For Accordion in Outreach page //
 var acc = document.getElementsByClassName("accordion");
 var i;

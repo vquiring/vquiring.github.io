@@ -19,39 +19,40 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 :root{
   /* Brand palette */
-  --site-primary: #1E3A5F; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #0D9488; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #0D9488; /* EDIT: pressed/selected primary button colour */
-  --site-primary-rgb: rgb(30, 58, 95); /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
-  --site-secondary: #64748b; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #475569; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #334155; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 100, 116, 139; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-primary: #1A2B44; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #132033; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #0D1725; /* EDIT: pressed/selected primary button colour */
+  --site-primary-rgb: 26, 43, 68; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
+  --site-secondary: #2A7073; /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-secondary-hover: #1F5557; /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-active: #163F41; /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-rgb: 42, 112, 115; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors â€” adjust to match your brand */
-  --site-success: #0d9488; /* EDIT: success/confirmation status colour */
-  --site-success-rgb: 13, 148, 136; /* EDIT: RGB channels matching success colour */
-  --site-info: #0dcaf0; /* EDIT: information status colour */
-  --site-info-rgb: 13, 202, 240; /* EDIT: RGB channels matching information colour */
-  --site-warning: #ffc107; /* EDIT: caution/warning status colour; check text contrast */
-  --site-warning-rgb: 255, 193, 7; /* EDIT: RGB channels matching warning colour */
-  --site-danger: #dc3545; /* EDIT: error/destructive-action status colour */
-  --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
+  --site-success: #2F6B4B; /* EDIT: success/confirmation status colour */
+  --site-success-rgb: 47, 107, 75; /* EDIT: RGB channels matching success colour */
+  --site-info: #2A63A8; /* EDIT: information status colour */
+  --site-info-rgb: 42, 99, 168; /* EDIT: RGB channels matching information colour */
+  --site-warning: #D9A441; /* EDIT: caution/warning status colour; check text contrast */
+  --site-warning-rgb: 217, 164, 65; /* EDIT: RGB channels matching warning colour */
+  --site-danger: #A63D40; /* EDIT: error/destructive-action status colour */
+  --site-danger-rgb: 166, 61, 64; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #F8FAFC; /* EDIT: overall page background */
-  --site-surface: ##889fbd; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #f8fafc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #212529; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #111827; /* EDIT: all heading text (h1â€“h6), navbar brand */
-  --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
+  --site-body-bg: #F8F9FA; /* EDIT: overall page background */
+  --site-surface: #FFFFFF; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #E2E8F0; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #333C4D; /* EDIT: default paragraph/body and table text */
+  --site-text-muted: #5F6673; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #1A2B44; /* EDIT: all heading text (h1â€“h6), navbar brand */
+  --site-border: #D1D9E0; /* EDIT: cards, forms, tables and component borders */
+  --site-border-strong: #767F8E;
+  --site-link: #1A2B44; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #2A7073; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: system-ui, "Inter", Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
-  --site-heading-font: "Special Gothic Condensed One", sans-serif; /* EDIT: font for headings h1â€“h6 */
+  --site-font: "Plus Jakarta Sans", sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-heading-font: "Arvo", sans serif; /* EDIT: font for headings h1â€“h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
   --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
@@ -60,7 +61,7 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-h4-size: 1.5rem; /* EDIT: H4 heading size */
   --site-h5-size: 1.25rem; /* EDIT: H5 heading size */
   --site-h6-size: 1rem; /* EDIT: H6 heading size */
-  --site-heading-weight: 700; /* EDIT: heading boldness; 400 normal, 600 semibold, 700 bold */
+  --site-heading-weight: 600; /* EDIT: heading boldness; 400 normal, 600 semibold, 700 bold */
 
   /* Layout and surfaces */
   --site-radius: 0.5rem; /* EDIT: rounded corners on buttons, form fields, dropdowns and accordions */
@@ -257,20 +258,22 @@ button:focus-visible,
 /* ========================================================================
    F. NAVIGATION, NAVBARS, AND DROPDOWNS
    ======================================================================== */
-.navbar { --bs-navbar-brand-color: var(--site-heading); }
+.navbar { --bs-navbar-brand-color: var(--site-surface); 
+}
 .navbar-brand { font-weight: 700; }
 /* Light navbar links: normal, hover and active colours from Section A. */
-.navbar-light, .navbar[data-bs-theme="light"] {
-  --bs-navbar-color: var(--site-text);
-  --bs-navbar-hover-color: var(--site-primary);
-  --bs-navbar-active-color: var(--site-primary);
+[data-bs-theme="light"] .navbar {
+  --bs-navbar-color: var(--site-surface);
+  --bs-navbar-hover-color: var(--site-secondary);
+  --bs-navbar-active-color: var(--site-surface);
+
 }
-.nav-link:hover, .nav-link:focus { color: var(--site-link-hover); }
+.nav-link:hover, .nav-link:focus { color: var(--site-secondary); }
 .nav-pills { --bs-nav-pills-border-radius: var(--site-radius); }
 /* Active pill navigation: primary background. */
 .nav-pills .nav-link.active,
-.nav-pills .show > .nav-link { background-color: var(--site-primary); }
-.nav-tabs .nav-link.active { color: var(--site-primary); }
+.nav-pills .show > .nav-link { background-color: var(--site-secondary); }
+.nav-tabs .nav-link.active { color: var(--site-surface); }
 /* Dropdown menus: border, radius, hover background/text and selected item. EDIT HERE: #fff active item text contrast. */
 .dropdown-menu {
   --bs-dropdown-border-radius: var(--site-radius);
@@ -340,8 +343,8 @@ button:focus-visible,
   --bs-pagination-active-bg: var(--site-primary);
   --bs-pagination-active-border-color: var(--site-primary);
 }
-.progress { --bs-progress-bg: var(--site-surface-muted); }
-.progress-bar { background-color: var(--site-primary); }
+.progress { --bs-progress-bg: var(--site-body-bg); }
+.progress-bar { background-color: var(--site-secondary); }
 .badge { font-weight: 600; }
 /* Primary alert box: EDIT HERE (0.1 and 0.25): tint and border opacity. */
 .alert-primary {
