@@ -43,7 +43,7 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-surface: #FFFFFF; /* EDIT: cards, forms, modals and accordion backgrounds */
   --site-surface-muted: #E2E8F0; /* EDIT: shaded sections, card headers, dropdown hover and footer */
   --site-text: #333C4D; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #5F6673; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-text-muted: #8a8f98; /* EDIT: subdued labels, footer text and .text-muted */
   --site-heading: #1A2B44; /* EDIT: all heading text (h1â€“h6), navbar brand */
   --site-border: #D1D9E0; /* EDIT: cards, forms, tables and component borders */
   --site-border-strong: #767F8E;
