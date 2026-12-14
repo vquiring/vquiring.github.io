@@ -59,6 +59,7 @@
                         <a class="nav-link" href="contact.html">Contact Me</a>
                     </li>
                 </ul>
+                <!--Creating Dark mode button and toggle-->
                 <button id="darkModeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
                 <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
                 <span class="theme-toggle__label">Dark mode</span>
@@ -70,7 +71,7 @@
 
 <main>
     <!--Section 1 - Work Experience -->
-    <section>
+    <section class="section-container">
     <!--Creating fluid container to adapt to different screen sizes-->
     <div class="container-fluid">
     <h1 class="section-title">Work Experience</h1>
@@ -109,7 +110,8 @@
     </div>
     </section>
 
-    <section>
+    <!--Table to list certifications with only horizontal borders and container-fluid to ensure responsiveness-->
+    <section class="section-container">
       <div class="container-fluid">
       <h1 class="section-title">Certifications</h1>
         <div class="list-cert">
@@ -177,6 +179,7 @@
       </div>
     </section>
 
+    <!--TECHNICAL SKILLS AND PROGRESS BARS-->
     <section id="grid" class="section-container">
       <div class="container-fluid">
       <h1 class="section-title">Technical Skills</h1>
@@ -262,6 +265,7 @@
 </div>
 </main>
 
+<!--Footer repeated in all pages wuth Javascript to update the year and keep current-->
 <footer class="footer">
     © <span id="year"></span> Vanessa Quiring. All rights reserved.
 </footer>
